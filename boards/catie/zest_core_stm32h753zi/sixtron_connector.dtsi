@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 CATIE
+ * Copyright (c) 2026 CATIE
  * SPDX-License-Identifier: Apache-2.0
  */
 
@@ -9,8 +9,8 @@
     sixtron_connector_1: sixtron-connector-1 {
         compatible = "sixtron-bus";
         #gpio-cells = <2>;
-        gpio-map-mask = <0xffffffff 0xffffffc0>;
-        gpio-map-pass-thru = <0 0x3f>;
+        gpio-map-mask = <0xffffffff 0xffffff00>;
+        gpio-map-pass-thru = <0x0 0xff>;
         gpio-map = <CAN_RX 0 &gpiob 5 0>,
                    <CAN_TX 0 &gpiob 6 0>,
                    <I2C_SCL 0 &gpiof 1 0>,
@@ -56,8 +56,8 @@
     sixtron_connector_2: sixtron-connector-2 {
         compatible = "sixtron-bus";
         #gpio-cells = <2>;
-        gpio-map-mask = <0xffffffff 0xffffffc0>;
-        gpio-map-pass-thru = <0 0x3f>;
+        gpio-map-mask = <0xffffffff 0xffffff00>;
+        gpio-map-pass-thru = <0x0 0xff>;
         gpio-map = <CAN_RX 0 &gpiod 0 0>,
                    <CAN_TX 0 &gpiod 1 0>,
                    <I2C_SCL 0 &gpiob 8 0>,
@@ -103,8 +103,8 @@
     sixtron_connector_1_pwm: sixtron-connector-1-pwm {
         compatible = "sixtron-pwm";
         #pwm-cells = <3>;
-        pwm-map-mask = <0xffffffff 0x0 0x0>;
-        pwm-map-pass-thru = <0x0 0xffffffff 0x0f>;
+        pwm-map-mask = <0xffffffff 0x0 0xffffff00>;
+        pwm-map-pass-thru = <0x0 0xffffffff 0xff>;
         pwm-map = <PWM1 0 0 &pwm5 4 0 0>,
                   <PWM2 0 0 &pwm3 1 0 0>,
                   <PWM3 0 0 &pwm3 3 0 0>,
@@ -114,8 +114,8 @@
     sixtron_connector_2_pwm: sixtron-connector-2-pwm {
         compatible = "sixtron-pwm";
         #pwm-cells = <3>;
-        pwm-map-mask = <0xffffffff 0x0 0x0>;
-        pwm-map-pass-thru = <0x0 0xffffffff 0x0f>;
+        pwm-map-mask = <0xffffffff 0x0 0xffffff00>;
+        pwm-map-pass-thru = <0x0 0xffffffff 0xff>;
         pwm-map = <PWM1 0 0 &pwm4 1 0 0>,
                   <PWM2 0 0 &pwm4 2 0 0>,
                   <PWM3 0 0 &pwm4 3 0 0>,
